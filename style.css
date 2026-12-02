@@ -1,0 +1,9 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#f4f6f8;color:#1b2430}
+header{background:#12355b;color:#fff;padding:12px 24px;display:flex;justify-content:space-between;align-items:center}
+main{max-width:920px;margin:20px auto;padding:0 16px}section{background:#fff;padding:20px;border-radius:10px;margin-top:12px}
+input,textarea,select{width:100%;box-sizing:border-box;padding:10px;margin:6px 0;border:1px solid #c7d0da;border-radius:6px;font:inherit}
+button{background:#1d6fb8;color:#fff;border:0;padding:10px 16px;border-radius:6px;cursor:pointer;margin:4px 4px 4px 0}
+nav button{background:#dde6ef;color:#12355b}nav button.on{background:#12355b;color:#fff}
+.card{border:1px solid #dde3ea;border-radius:8px;padding:14px;margin:12px 0;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #e3e8ee;text-align:left}
+@media print{header,nav,button,#profil,#offre,#suivi{display:none!important}.card{border:0}}

@@ -1,0 +1,20 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stage Studio – SIG</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body>
+<header><h1>Stage Studio</h1><div id="auth"></div></header>
+<main>
+<section id="login" hidden><h2>Connexion</h2><input id="email" type="email" autocomplete="email" required placeholder="votre@email.fr"><button id="btnLogin">Recevoir le lien magique</button><p id="loginMsg"></p></section>
+<div id="app" hidden>
+<nav><button data-tab="profil" class="on">1. Mon profil</button><button data-tab="offre">2. Offre (URL)</button><button data-tab="resultat">3. Dossier généré</button><button data-tab="suivi">4. Suivi</button></nav>
+<section id="profil" class="tab"><h2>Mon profil (une seule fois)</h2>
+<input id="p_nom" placeholder="Nom Prénom"><input id="p_titre" placeholder="Titre (ex : Étudiant en géomatique)">
+<input id="p_contact" placeholder="Email · Téléphone · LinkedIn · Ville">
+<textarea id="p_cv" rows="14" placeholder="Collez ici tout votre CV : formation, expériences, projets (cartes risques, érosion littorale, réseau...), compétences QGIS, PostGIS, Python..."></textarea>
+<button id="saveProfil">Enregistrer</button><span id="pMsg"></span></section>
+<section id="offre" class="tab" hidden><h2>Offre de stage</h2>
+<input id="url" type="url" placeholder="https://... URL de l'offre">
+<textarea id="texte" rows="6" placeholder="(Optionnel) Si le site bloque la lecture, collez le texte de l'offre ici"></textarea>
+<button id="go">Analyser et générer le dossier</button><p id="status"></p></section>
+<section id="resultat" class="tab" hidden><h2>Dossier généré</h2><p id="resultMsg" role="status"></p><div id="out"></div></section>
+<section id="suivi" class="tab" hidden><h2>Suivi des candidatures</h2><table id="tbl"><thead><tr><th>Date</th><th>Poste</th><th>Entreprise</th><th>Statut</th><th></th></tr></thead><tbody></tbody></table></section>
+</div></main><script src="config.js"></script><script src="app.js"></script></body></html>
